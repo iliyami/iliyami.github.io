@@ -34,7 +34,14 @@ def total_downloads():
     total, page = 0, 1
     while True:
         releases = gh(f"repos/{REPO}/releases?per_page=100&page={page}")
-        total += sum(a["download_count"] for r in releases for a in r["assets"])
+        # Skip Sparkle's appcast*.xml feeds: every installed copy fetches them when it
+        # checks for updates, so counting them would inflate "downloads".
+        total += sum(
+            a["download_count"]
+            for r in releases
+            for a in r["assets"]
+            if not a["name"].lower().endswith(".xml")
+        )
         if len(releases) < 100:
             return total
         page += 1

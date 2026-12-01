@@ -35,7 +35,7 @@ site/
 
 ## Live MacSai stats
 
-MacSai's GitHub stars and total release downloads are baked into `index.html` by `.github/workflows/update-stats.yml`, which runs nightly (and on demand from the Actions tab). `.github/scripts/update_stats.py` rewrites the text of every element tagged `data-stat="macsai-stars"` / `data-stat="macsai-downloads"` and the workflow commits only when a displayed value changes. Numbers are floored (`2,097` → `2K+`, `126,468` → `126K+`) so they never overstate. Visitors make no API calls. To show a stat somewhere new, add a `data-stat` attribute to the element.
+MacSai's GitHub stars and total release downloads (excluding the `appcast*.xml` update feeds, which every installed copy polls) are baked into `index.html` by `.github/workflows/update-stats.yml`, which runs nightly (and on demand from the Actions tab). `.github/scripts/update_stats.py` rewrites the text of every element tagged `data-stat="macsai-stars"` / `data-stat="macsai-downloads"` and the workflow commits only when a displayed value changes. Numbers are floored (`2,097` → `2K+`, `126,468` → `126K+`) so they never overstate. Visitors make no API calls. To show a stat somewhere new, add a `data-stat` attribute to the element.
 
 ## Easter egg
 
