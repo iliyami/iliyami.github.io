@@ -210,11 +210,15 @@ const Dag = {
 /* ---------- BibTeX copy ---------- */
 const Bibtex = {
   entries: {
-    sigmod: `@inproceedings{mirzaei2027transaction,
-  title={Transaction Order Under Attack: Benchmarking MEV in DAG-based BFT Consensus Protocols},
+    sigmod: `@article{mirzaei2026transaction,
   author={Mirzaei, Iliya and Cai, Zichun and Wu, Chenyuan and Amiri, Mohammad Javad},
-  booktitle={Proceedings of the ACM SIGMOD International Conference on Management of Data},
-  year={2027}
+  title={Transaction Order Under Attack: Benchmarking MEV in DAG-based BFT Consensus Protocols},
+  year={2026}, issue_date={December 2026},
+  publisher={Association for Computing Machinery}, address={New York, NY, USA},
+  volume={4}, number={6},
+  url={https://doi.org/10.1145/3856378}, doi={10.1145/3856378},
+  journal={Proc. ACM Manag. Data}, month=dec,
+  articleno={383}, numpages={27}
 }`,
     fair: `@misc{mirzaei2026fair,
   title={Fair on the Surface: Transaction-Ordering Bias and MEV in Mysticeti DAG-based BFT Protocol},
